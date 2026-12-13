@@ -39,4 +39,4 @@ namespace CafeLatte.Infrastructure.Data
             modelBuilder.ApplyConfiguration(new CoffeeShopConfiguration());
         }
     }
-}g
+}
