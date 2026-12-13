@@ -1,0 +1,34 @@
+[
+  {
+    "Name": "Morning Bliss Cafe",
+    "Address": "123 Sunrise Lane, Early Bird City",
+    "OpeningTime": "07:00:00",
+    "ClosingTime": "17:00:00",
+    "Location": "Downtown",
+    "Rating": 4.7
+  },
+  {
+    "Name": "All Day Brews",
+    "Address": "456 Neutral Blvd, Indifferent Town",
+    "OpeningTime": "00:00:00",
+    "ClosingTime": "23:59:59",
+    "Location": "Suburbs",
+    "Rating": 3.9
+  },
+  {
+    "Name": "Budget Beans",
+    "Address": "222 Wallet Street, Thrifty City",
+    "OpeningTime": "08:00:00",
+    "ClosingTime": "20:00:00",
+    "Location": "Residential Area",
+    "Rating": 2.3
+  },
+  {
+    "Name": "Premium Pour",
+    "Address": "55 Elite Plaza, Fancy Town",
+    "OpeningTime": "09:00:00",
+    "ClosingTime": "21:00:00",
+    "Location": "Business District",
+    "Rating": 5.0
+  }
+]

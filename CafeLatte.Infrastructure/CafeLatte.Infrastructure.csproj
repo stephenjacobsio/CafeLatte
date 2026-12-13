@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Entity Framework Core and related database providers -->
+        <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.0" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.0">
+          <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+          <PrivateAssets>all</PrivateAssets>
+        </PackageReference>
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.0" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.0" />
+        <PackageReference Include="Microsoft.Extensions.Configuration" Version="9.0.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <!-- References to other projects in the solution -->
+        <ProjectReference Include="..\CafeLatte.Domain\CafeLatte.Domain.csproj" />
+        <ProjectReference Include="..\CafeLatte.Application\CafeLatte.Application.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <!-- Folder organization -->
+        <Folder Include="Repositories\" />
+        <Folder Include="Extensions\" />
+    </ItemGroup>
+
+</Project>
