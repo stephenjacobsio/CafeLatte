@@ -89,18 +89,17 @@ public class CoffeeShopsController : ControllerBase
     /// <summary>
     /// Deletes a coffee shop by its ID.
     /// </summary>
-    /// <param name="deleteDto">The DTO containing the ID of the coffee shop to delete.</param>
+    /// <param name="id">The coffee shop identifier.</param>
     /// <returns>No content if deleted successfully.</returns>
-    [HttpDelete]
+    [HttpDelete("{id:guid}")]
     [ProducesResponseType(StatusCodes.Status204NoContent)]
-    [ProducesResponseType(StatusCodes.Status400BadRequest)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
-    public async Task<IActionResult> Delete([FromBody] CoffeeShopDetailsDto deleteDto)
+    public async Task<IActionResult> Delete([FromRoute] Guid id)
     {
-        var response = await _coffeeShopService.DeleteAsync(deleteDto);
+        var response = await _coffeeShopService.DeleteAsync(id);
 
-        return response.IsSuccess 
-            ? NoContent() 
+        return response.IsSuccess
+            ? NoContent()
             : NotFound(new { Error = response.Message });
     }
 }

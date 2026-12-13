@@ -70,11 +70,11 @@ public class CoffeeShopService : ICoffeeShopService
     /// <summary>
     /// Deletes a coffee shop by its ID.
     /// </summary>
-    /// <param name="dto">The coffee shop delete request.</param>
+    /// <param name="id">The coffee shop identifier.</param>
     /// <returns>A command response indicating success or failure.</returns>
-    public async Task<CommandResponse<bool>> DeleteAsync(CoffeeShopDetailsDto dto)
+    public async Task<CommandResponse<bool>> DeleteAsync(Guid id)
     {
-        var command = new DeleteCoffeeShopCommand(dto.Id);
+        var command = new DeleteCoffeeShopCommand(id);
         return await _mediator.Send(command);
     }
 }

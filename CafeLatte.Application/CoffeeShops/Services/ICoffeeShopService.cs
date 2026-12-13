@@ -40,7 +40,7 @@ public interface ICoffeeShopService
     /// <summary>
     /// Deletes a coffee shop by its unique identifier.
     /// </summary>
-    /// <param name="dto">The details of the coffee shop to delete.</param>
+    /// <param name="id">The id of the coffee shop to delete.</param>
     /// <returns>A response indicating the success of the operation.</returns>
-    Task<CommandResponse<bool>> DeleteAsync(CoffeeShopDetailsDto dto);
+    Task<CommandResponse<bool>> DeleteAsync(Guid id);
 }
